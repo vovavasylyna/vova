@@ -31,6 +31,9 @@ menus:
     - name: travel
       url: /travel/
       weight: 6
+    - name: health
+      url: https://health.vasylyna.net
+      weight: 7
 
 markup:
   goldmark:
